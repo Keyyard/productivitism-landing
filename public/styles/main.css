@@ -1907,3 +1907,214 @@ h1, h2, h3, h4, h5, h6 {
   .hero-content { opacity: 1; transform: none; }
   .hero-sprite  { opacity: 1; transform: none; }
 }
+
+/* ============================================================
+   STORE BADGES v2 - crisp SVG icons, equal-size pixel badges
+   ============================================================ */
+.store-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.store-badges--center { justify-content: center; }
+
+.btn--store {
+  gap: 12px;
+  min-width: 196px;
+  min-height: 60px;
+  padding: 10px 20px 10px 16px;
+  justify-content: flex-start;
+  background: #0b0907;
+  color: var(--text);
+  border: 2px solid var(--border-light);
+  box-shadow: 4px 4px 0 var(--border);
+}
+
+.btn--store:hover {
+  border-color: var(--accent);
+  box-shadow: 2px 2px 0 var(--border);
+}
+
+.btn--store .btn-store-icon,
+.btn--lg.btn--store .btn-store-icon {
+  width: 28px;
+  height: 28px;
+  color: var(--text);
+}
+
+.btn--store .btn-store-sub {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+}
+
+.btn--store .btn-store-name {
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: 1px;
+}
+
+.btn--ghost .btn-store-icon { width: 18px; height: 18px; }
+
+.hero-webapp {
+  align-self: flex-start;
+  margin-top: 4px;
+}
+
+.hero-cta { flex-direction: column; align-items: flex-start; gap: 14px; }
+
+.download-badges-legacy, .android-waitlist { display: none; }
+
+.download-divider { margin-top: var(--gap-lg); }
+
+@media (max-width: 768px) {
+  .hero-cta { align-items: stretch; }
+  .hero-cta .store-badges { flex-direction: column; }
+  .hero-cta .btn--store,
+  .hero-webapp { width: 100%; justify-content: center; align-self: stretch; }
+  .store-badges--center { flex-direction: column; align-items: center; }
+  .store-badges--center .btn--store { width: 100%; max-width: 280px; justify-content: center; }
+}
+
+/* ============================================================
+   SCREENSHOTS v2 - App Store panels, full-bleed scroll strip
+   ============================================================ */
+.shots-track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: clamp(200px, calc((min(100vw, 1480px) - 72px - 5 * 16px) / 6), 260px);
+  gap: 16px;
+  justify-content: safe center;
+  max-width: 1480px;
+  margin: var(--gap-lg) auto 0;
+  padding: 4px 24px 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding: 0 24px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-light) transparent;
+}
+
+.shots-track::-webkit-scrollbar { height: 6px; }
+.shots-track::-webkit-scrollbar-thumb { background: var(--border-light); }
+
+.shot {
+  scroll-snap-align: start;
+  border: 2px solid var(--border);
+  box-shadow: var(--shadow-card);
+  background: #2a1d14;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.shot:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--border);
+}
+
+.shot img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 603 / 1311;
+}
+
+@media (max-width: 768px) {
+  .shots-track { grid-auto-columns: 62vw; padding: 4px 20px 16px; }
+}
+
+/* ============================================================
+   INSTAGRAM - official embeds in a scroll strip
+   ============================================================ */
+.ig-track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 340px;
+  gap: 20px;
+  justify-content: safe center;
+  align-items: start;
+  max-width: 1480px;
+  margin: var(--gap-lg) auto 0;
+  padding: 4px 24px 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding: 0 24px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-light) transparent;
+}
+
+.ig-track::-webkit-scrollbar { height: 6px; }
+.ig-track::-webkit-scrollbar-thumb { background: var(--border-light); }
+
+.ig-item {
+  scroll-snap-align: start;
+  border: 2px solid var(--border);
+  box-shadow: var(--shadow-card);
+  background: #fff;
+  min-height: 420px;
+}
+
+.ig-item .instagram-media,
+.ig-item iframe {
+  margin: 0 !important;
+  min-width: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Shown until embed.js swaps the blockquote for an iframe */
+.ig-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 420px;
+  padding: 24px;
+  background: var(--card-darker);
+  color: var(--text);
+  font-family: var(--font-vt323);
+  font-size: 20px;
+  letter-spacing: 0.04em;
+}
+
+.ig-follow {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--gap-md);
+}
+
+@media (max-width: 480px) {
+  .ig-track { grid-auto-columns: 84vw; padding: 4px 20px 16px; }
+}
+
+/* ── Web app button: same shape as store badges, accent filled ── */
+.btn--web {
+  gap: 12px;
+  min-width: 196px;
+  min-height: 60px;
+  padding: 10px 20px 10px 16px;
+  justify-content: flex-start;
+  background: var(--accent);
+  color: #0b0907;
+  border: 2px solid var(--accent);
+  box-shadow: 4px 4px 0 var(--border);
+}
+.btn--web:hover { box-shadow: 2px 2px 0 var(--border); }
+.btn--web .btn-store-icon { width: 26px; height: 26px; color: #0b0907; }
+.btn--web .btn-store-sub {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: rgba(11, 9, 7, 0.7);
+}
+.btn--web .btn-store-name { font-size: 24px; line-height: 1; color: #0b0907; }
+.hero-webapp { margin-top: 0; }
+
+/* ── Hero background: coffee shop banner ─────────────────── */
+.hero,
+.hero-scene {
+  background-image: url('../assets/hero/banner-coffee.png');
+  background-position: center center;
+}
+/* Banner already has a character in it */
+.hero-scene .sprite-stack { display: none; }

@@ -4,7 +4,7 @@
 
 const DATA = {
   hero: {
-    eyebrow: "▶ EARLY ACCESS - FREE",
+    eyebrow: "▶ NOW ON iOS & ANDROID - FREE",
     title: "PRODUCTIVITISM",
     subtitle: "Pixel RPG for Habits & Focus",
     body: "Productivitism is a gamified habit tracker life RPG built for focus, routines, and ADHD brains that juggle too many goals at once. If you want to code, work out, read, and build something meaningful without burnout, you can turn each life role into a character and make progress one quest at a time.",
@@ -13,7 +13,7 @@ const DATA = {
     learnMore: "Learn more →",
     webAppUrl: "https://app.productivitism.com",
     appStoreUrl: "https://apps.apple.com/us/app/productivitism-life-rpg/id6761625990",
-    googlePlayUrl: "#download",
+    googlePlayUrl: "https://play.google.com/store/apps/details?id=com.productivitism.app",
     sprite: {
       base: "assets/sprites/base/base.png",
       skin: "assets/sprites/skin/skin_tone.png",
@@ -143,17 +143,32 @@ const DATA = {
     tagline: "Free during Early Access",
     webAppUrl: "https://app.productivitism.com",
     webAppNote: "No install. Runs right in your browser.",
-    divider: "or get the app",
+    divider: "or skip the install",
     appStoreUrl: "https://apps.apple.com/us/app/productivitism-life-rpg/id6761625990",
-    googlePlayUrl: "#download",
+    googlePlayUrl: "https://play.google.com/store/apps/details?id=com.productivitism.app",
     appStoreText: "Download on the",
-    googlePlayText: "Android - Notify Me"
+    googlePlayText: "Get it on"
+  },
+  instagram: {
+    label: "From the feed",
+    title: "PRODUCTIVITY PSYCHOLOGY",
+    subtitle: "Short videos on why your brain works the way it does, and how to make it work for you.",
+    profileUrl: "https://www.instagram.com/productivitism.app/",
+    // Post shortcodes from instagram.com/p/<code>/ - newest first. Swap these to feature other posts.
+    posts: [
+      { code: "Dgwd7BKkV_k" },
+      { code: "DgwdwPlRAXw" },
+      { code: "Dgsg8OHNde3" },
+      { code: "DgqlMTvPSIl" },
+      { code: "Dgo4IuqpkKC" },
+      { code: "DglGDm5tMr4" }
+    ]
   },
   nav: {
     links: [
       { label: "Features", href: "#features" },
-      { label: "Guide", href: "#guide" },
-      { label: "Classes", href: "#classes" },
+      { label: "Screenshots", href: "#screenshots" },
+      { label: "Instagram", href: "#instagram" },
       { label: "Web Version", href: "https://app.productivitism.com" },
       { label: "Download", href: "#download" }
     ]

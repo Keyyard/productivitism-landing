@@ -30,6 +30,16 @@
       }
       case 'footer-link':
         return `<a href="${item.href}">${item.label}</a>`;
+      case 'ig-post': {
+        const url = `https://www.instagram.com/p/${item.code}/`;
+        return `
+          <div class="ig-item">
+            <blockquote class="instagram-media" data-instgrm-permalink="${url}?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14">
+              <a href="${url}" target="_blank" rel="noopener noreferrer" class="ig-fallback">View this post on Instagram →</a>
+            </blockquote>
+          </div>
+        `;
+      }
       default:
         return '';
     }
@@ -283,44 +293,35 @@
     });
   }
 
-  window.handleAndroidWaitlist = function handleAndroidWaitlist(e) {
-    e.preventDefault();
-    const input = document.getElementById('android-email');
-    const msg = document.getElementById('android-waitlist-msg');
-    if (!input || !msg) return;
+  /* Instagram embeds: load Instagram's embed.js only when the section nears the viewport */
+  function initInstagram() {
+    const section = document.getElementById('instagram');
+    if (!section || section.dataset.igInit === 'true') return;
+    section.dataset.igInit = 'true';
 
-    const email = input.value.trim();
-    const valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    const load = () => {
+      if (window.instgrm) {
+        window.instgrm.Embeds.process();
+        return;
+      }
+      const script = document.createElement('script');
+      script.src = 'https://www.instagram.com/embed.js';
+      script.async = true;
+      document.body.appendChild(script);
+    };
 
-    if (!valid) {
-      msg.style.color = 'var(--destructive)';
-      msg.textContent = 'Enter a valid email address.';
-      input.focus();
-      return;
-    }
-
-    const FORM_ID = '1FAIpQLSdPxf-FDgaXb6OCxJKEwhR7M5EfYjdVXQuJHwyqvrJshnTLKQ';
-    const ENTRY = 'entry.1816769068';
-    const url = `https://docs.google.com/forms/d/e/${FORM_ID}/formResponse`;
-
-    fetch(url, {
-      method: 'POST',
-      mode: 'no-cors',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: `${ENTRY}=${encodeURIComponent(email)}`
-    }).catch(() => {});
-
-    msg.style.color = 'var(--accent)';
-    msg.textContent = "You're on the list. We'll notify you when Android launches.";
-    input.value = '';
-    input.disabled = true;
-
-    const btn = document.querySelector('.android-waitlist-btn');
-    if (btn) btn.disabled = true;
-  };
+    if (!('IntersectionObserver' in window)) return load();
+    const io = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) {
+        io.disconnect();
+        load();
+      }
+    }, { rootMargin: '600px 0px' });
+    io.observe(section);
+  }
 
   (async function initApp() {
-    const sections = ['nav', 'hero', 'features', 'guide', 'classes', 'research', 'screenshots', 'download', 'footer'];
+    const sections = ['nav', 'hero', 'screenshots', 'features', 'instagram', 'research', 'download', 'footer'];
 
     await Promise.all(
       sections.map(async (name) => {
@@ -344,6 +345,7 @@
     initSmoothAnchors();
     initScreenshotInteractions();
     initCarousels();
+    initInstagram();
 
     window.addEventListener('content-synced', () => {
       initReveal();
