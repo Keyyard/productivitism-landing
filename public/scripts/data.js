@@ -25,7 +25,7 @@ const DATA = {
   },
   features: {
     label: "Your real-life party",
-    title: "BUILD MULTIPLE IDENTITIES",
+    title: "HABIT TRACKER WITH A CHARACTER FOR EVERY ROLE",
     subtitle: "Stop mixing up your roles. Each character represents a different part of who you are - The Developer, The Athlete, The Creator, The Student. Level them up independently.",
     items: [
       {
@@ -57,7 +57,7 @@ const DATA = {
       {
         id: "feat-focus",
         badge: "+XP",
-        title: "COZY FOCUS ROOM",
+        title: "COZY PIXEL FOCUS TIMER",
         description: "Enter deep focus without burnout. Sit your character in a pixel-art sanctuary with ambient soundscapes. ADHD-friendly and streak-proof.",
         details: [
           "Two modes: Countdown (Pomodoro-style) and Endurance (open-ended)",
@@ -133,7 +133,7 @@ const DATA = {
   },
   research: {
     label: "Backed by research",
-    title: "BUILT ON ACADEMIC WORK",
+    title: "ADHD-FRIENDLY HABIT TRACKER, BACKED BY RESEARCH",
     subtitle: "Productivitism's pixel aesthetic and no-punishment loops aren't a gimmick. they come from published research on behavioral psychology and cognitive load."
   },
   download: {
