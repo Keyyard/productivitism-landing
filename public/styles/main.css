@@ -2118,3 +2118,15 @@ h1, h2, h3, h4, h5, h6 {
 }
 /* Banner already has a character in it */
 .hero-scene .sprite-stack { display: none; }
+
+/* Mobile: banner lives only in the contained .hero-scene panel, not behind the text */
+@media (max-width: 760px) {
+  .hero {
+    background-image: none;
+    background-color: var(--bg);
+  }
+  .hero-scene {
+    background-size: cover;
+    background-position: center center;
+  }
+}
