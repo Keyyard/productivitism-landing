@@ -169,6 +169,7 @@ const DATA = {
       { label: "Features", href: "#features" },
       { label: "Screenshots", href: "#screenshots" },
       { label: "Instagram", href: "#instagram" },
+      { label: "Compare", href: "/alternatives" },
       { label: "Web Version", href: "https://app.productivitism.com" },
       { label: "Download", href: "#download" }
     ]
@@ -176,6 +177,8 @@ const DATA = {
   footer: {
     copyright: "© 2026 Productivitism. All rights reserved.",
     links: [
+      { label: "Habitica Alternatives", href: "/alternatives" },
+      { label: "Productivitism vs Habitica", href: "/vs-habitica" },
       { label: "Web Version", href: "https://app.productivitism.com" },
       { label: "Privacy", href: "privacy.html" },
       { label: "Terms", href: "terms.html" }
