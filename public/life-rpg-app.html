@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ── Primary Meta ───────────────────────────────────────── -->
+  <title>Life RPG App: Turn Your Real Life Into a Pixel RPG | Productivitism</title>
+  <meta name="description" content="Productivitism is a life RPG app: a pixel character for every role you play, quests, habit rituals and a cozy focus room. Level up your real life, free on iOS, Android and web." />
+  <link rel="canonical" href="https://productivitism.com/life-rpg-app" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+
+  <!-- ── Favicon ────────────────────────────────────────────── -->
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/images/icon.png" />
+
+  <!-- ── Open Graph / Social ───────────────────────────────── -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://productivitism.com/life-rpg-app" />
+  <meta property="og:title"       content="Life RPG App: Turn Your Real Life Into a Pixel RPG" />
+  <meta property="og:description" content="Productivitism is a life RPG app: a pixel character for every role you play, quests, habit rituals and a cozy focus room. Level up your real life, free on iOS, Android and web." />
+  <meta property="og:image"       content="https://productivitism.com/og-image.png" />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:site"        content="@keyyard" />
+  <meta name="twitter:title"       content="Life RPG App: Turn Your Real Life Into a Pixel RPG" />
+  <meta name="twitter:description" content="Productivitism is a life RPG app: a pixel character for every role you play, quests, habit rituals and a cozy focus room. Level up your real life, free on iOS, Android and web." />
+  <meta name="twitter:image"       content="https://productivitism.com/og-image.png" />
+
+  <!-- ── Theme color ────────────────────────────────────────── -->
+  <meta name="theme-color" content="#13161e" />
+
+  <!-- ── Structured Data ────────────────────────────────────── -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Life RPG App: Turn Your Real Life Into a Pixel RPG",
+  "description": "Productivitism is a life RPG app: a pixel character for every role you play, quests, habit rituals and a cozy focus room. Level up your real life, free on iOS, Android and web.",
+  "url": "https://productivitism.com/life-rpg-app",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Productivitism",
+    "url": "https://productivitism.com/"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Hieu Trinh"
+  }
+}
+  </script>
+
+  <!-- ── Resource Hints ─────────────────────────────────────── -->
+  <link rel="preload" as="font" href="assets/fonts/Jersey10-Regular.woff2" type="font/woff2" crossorigin />
+  <link rel="preload" as="font" href="assets/fonts/VT323-Regular.woff2" type="font/woff2" crossorigin />
+
+  <!-- ── Styles ─────────────────────────────────────────────── -->
+  <link rel="stylesheet" href="styles/main.css" />
+
+  <!-- ── Page-specific styles ───────────────────────────────── -->
+  <style>
+    /* ── Page wrapper ──────────────────────────────────────── */
+    .vs-page {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 120px 24px 80px;
+    }
+
+    /* ── Page header ───────────────────────────────────────── */
+    .vs-eyebrow {
+      font-family: var(--font-vt323);
+      font-size: 16px;
+      color: var(--accent);
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: var(--gap-sm);
+    }
+
+    .vs-h1 {
+      font-family: var(--font-jersey);
+      font-size: clamp(26px, 4.5vw, 44px);
+      color: var(--text);
+      letter-spacing: 1px;
+      line-height: 1.1;
+      margin-bottom: var(--gap-md);
+    }
+
+    .vs-intro {
+      font-size: 15px;
+      color: var(--muted);
+      line-height: 1.8;
+      max-width: 640px;
+      margin-bottom: var(--gap-xl);
+    }
+
+    /* ── Pixel divider ─────────────────────────────────────── */
+    .vs-pixel-divider {
+      height: 4px;
+      background: repeating-linear-gradient(
+        90deg,
+        var(--border) 0, var(--border) 8px,
+        transparent 8px, transparent 12px
+      );
+      margin: var(--gap-xl) 0;
+      opacity: 0.5;
+    }
+
+    /* ── Section labels + headings ─────────────────────────── */
+    .vs-section-label {
+      font-family: var(--font-vt323);
+      font-size: 16px;
+      color: var(--accent);
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: var(--gap-sm);
+    }
+
+    .vs-h2 {
+      font-family: var(--font-jersey);
+      font-size: clamp(22px, 3.5vw, 34px);
+      color: var(--text);
+      letter-spacing: 1px;
+      margin-bottom: var(--gap-md);
+    }
+
+    .vs-h2--habitica { color: var(--parchment-dim); }
+    .vs-h2--productivitism { color: var(--accent); }
+
+    .vs-body {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.8;
+      max-width: 680px;
+      margin-bottom: var(--gap-md);
+    }
+
+    /* ── Comparison cards ──────────────────────────────────── */
+    .vs-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--gap-lg);
+      margin-bottom: var(--gap-xl);
+    }
+
+    .vs-card {
+      background: var(--card-dark);
+      border: 2px solid var(--border);
+      box-shadow: var(--shadow-card);
+      padding: var(--gap-lg);
+      position: relative;
+    }
+
+    .vs-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+    }
+
+    .vs-card--habitica::before { background: var(--parchment-dim); }
+    .vs-card--productivitism::before { background: var(--accent); }
+
+    .vs-card-name {
+      font-family: var(--font-jersey);
+      font-size: 22px;
+      letter-spacing: 1px;
+      margin-bottom: var(--gap-md);
+    }
+
+    .vs-card--habitica .vs-card-name { color: var(--parchment-dim); }
+    .vs-card--productivitism .vs-card-name { color: var(--accent); }
+
+    /* ── Comparison section block ──────────────────────────── */
+    .vs-section-block {
+      background: var(--card-dark);
+      border: 2px solid var(--border);
+      box-shadow: var(--shadow-card);
+      padding: var(--gap-lg);
+      margin-bottom: var(--gap-lg);
+      position: relative;
+    }
+
+    .vs-section-block::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+    }
+
+    .vs-section-block--habitica-good::before  { background: var(--parchment-dim); }
+    .vs-section-block--habitica-bad::before   { background: var(--border-light); }
+    .vs-section-block--productivitism::before { background: var(--accent); }
+
+    .vs-block-heading {
+      font-family: var(--font-jersey);
+      font-size: 20px;
+      letter-spacing: 1px;
+      margin-bottom: var(--gap-md);
+      padding-bottom: var(--gap-sm);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .vs-section-block--habitica-good  .vs-block-heading  { color: var(--parchment-dim); }
+    .vs-section-block--habitica-bad   .vs-block-heading  { color: var(--muted); }
+    .vs-section-block--productivitism .vs-block-heading  { color: var(--accent); }
+
+    /* ── Lists ─────────────────────────────────────────────── */
+    .vs-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .vs-list li {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.7;
+      padding-left: 18px;
+      position: relative;
+    }
+
+    .vs-list li::before {
+      position: absolute;
+      left: 0;
+      font-family: var(--font-jersey);
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .vs-section-block--habitica-good  .vs-list li::before { content: '›'; color: var(--parchment-dim); }
+    .vs-section-block--habitica-bad   .vs-list li::before { content: '›'; color: var(--muted-dark); }
+    .vs-section-block--productivitism .vs-list li::before { content: '›'; color: var(--accent); }
+
+    .vs-list strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* ── Summary / verdict ─────────────────────────────────── */
+    .vs-summary {
+      margin-bottom: var(--gap-xl);
+    }
+
+    .vs-summary-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--gap-lg);
+    }
+
+    .vs-verdict-card {
+      background: var(--card-darker);
+      border: 2px solid var(--border);
+      padding: var(--gap-lg);
+      position: relative;
+    }
+
+    .vs-verdict-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+    }
+
+    .vs-verdict-card--habitica::before       { background: var(--parchment-dim); }
+    .vs-verdict-card--productivitism::before { background: var(--accent); }
+
+    .vs-verdict-label {
+      font-family: var(--font-jersey);
+      font-size: 13px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: var(--gap-sm);
+    }
+
+    .vs-verdict-card--habitica       .vs-verdict-label { color: var(--parchment-dim); }
+    .vs-verdict-card--productivitism .vs-verdict-label { color: var(--accent); }
+
+    .vs-verdict-heading {
+      font-family: var(--font-jersey);
+      font-size: 19px;
+      color: var(--text);
+      letter-spacing: 0.5px;
+      margin-bottom: var(--gap-sm);
+    }
+
+    .vs-verdict-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .vs-verdict-list li {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.6;
+      padding-left: 16px;
+      position: relative;
+    }
+
+    .vs-verdict-card--habitica       .vs-verdict-list li::before { content: '›'; position: absolute; left: 0; color: var(--parchment-dim); }
+    .vs-verdict-card--productivitism .vs-verdict-list li::before { content: '›'; position: absolute; left: 0; color: var(--accent); }
+
+    /* ── CTA section ───────────────────────────────────────── */
+    .vs-cta {
+      text-align: center;
+      padding: var(--gap-xl) 0 var(--gap-lg);
+      border-top: 2px solid var(--border);
+    }
+
+    .vs-cta-label {
+      font-family: var(--font-vt323);
+      font-size: 20px;
+      color: var(--muted);
+      letter-spacing: 0.1em;
+      margin-bottom: var(--gap-md);
+    }
+
+    /* ── Habitica notice ───────────────────────────────────── */
+    .vs-note {
+      display: flex;
+      gap: 10px;
+      background: var(--bg-darker);
+      border: 1px solid var(--border-light);
+      padding: 12px 16px;
+      margin-bottom: var(--gap-xl);
+      font-size: 13px;
+      color: var(--muted-dark);
+      line-height: 1.6;
+    }
+
+    .vs-note-icon {
+      font-family: var(--font-jersey);
+      font-size: 16px;
+      color: var(--muted-dark);
+      flex-shrink: 0;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 760px) {
+      .vs-page         { padding: 100px 20px 60px; }
+      .vs-cards        { grid-template-columns: 1fr; }
+      .vs-summary-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 480px) {
+      .vs-page { padding: 90px 16px 60px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── NAV ────────────────────────────────────────────────── -->
+  <nav class="nav" aria-label="Main navigation">
+    <a class="nav-logo" href="/" aria-label="Productivitism home">
+      PRODUCTIVI<span>TISM</span>
+    </a>
+    <div class="nav-links">
+      <a href="/#features">Features</a>
+      <a href="/alternatives">Compare</a>
+      <a href="/#instagram">Instagram</a>
+      <a href="/#screenshots">Screenshots</a>
+      <a href="https://apps.apple.com/us/app/productivitism-life-rpg/id6761625990" class="nav-cta" target="_blank" rel="noopener noreferrer">Download</a>
+    </div>
+    <button class="nav-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <main>
+    <div class="vs-page">
+
+      <span class="vs-eyebrow">▶ Life RPG</span>
+      <h1 class="vs-h1">The Life RPG App With a Character for Every Role You Play</h1>
+      <p class="vs-intro">Turn habits into quests and your goals into pixel characters. Productivitism is a life RPG app built for people who are more than one thing.</p>
+
+      <div class="vs-pixel-divider"></div>
+
+      <span class="vs-section-label">The idea_</span>
+      <h2 class="vs-h2">What is a life RPG app?</h2>
+      <p class="vs-body">A life RPG app treats your real life like a role-playing game: habits and tasks become quests, doing them earns XP, and you level up. Productivitism takes this one step further. Most people are several things at once, so instead of one avatar for everything, you build <strong>a separate pixel character for each life role</strong>.</p>
+
+      <span class="vs-section-label">How it works_</span>
+      <h2 class="vs-h2">Characters, quests and rituals</h2>
+      <div class="vs-section-block vs-section-block--productivitism">
+        <h3 class="vs-block-heading">The core loop</h3>
+        <ul class="vs-list">
+          <li><strong>Characters:</strong> create The Developer, The Athlete, The Creator, The Student, each with its own look, class and stats (12 class archetypes).</li>
+          <li><strong>Daily Rituals:</strong> check, count or measure habits tied to a character.</li>
+          <li><strong>Quest Board:</strong> tasks with 1–10 difficulty that scale the XP reward, with subtasks, due dates and voice memos.</li>
+          <li><strong>Focus Room:</strong> a cozy pixel study room with ambient sounds that earns XP while you concentrate.</li>
+          <li><strong>Party stats:</strong> see which role gets your time and which is neglected.</li>
+        </ul>
+      </div>
+
+      <span class="vs-section-label">Why separate characters_</span>
+      <h2 class="vs-h2">Stop mixing your roles</h2>
+      <p class="vs-body">One shared list forces coding, fitness and study to compete. With a character per role, you decide who you are being today and see only that character’s habits and quests. Levels only go up, so a missed day never erases progress. Compare how this differs from the long-running RPG tracker in <a href="/vs-habitica">Productivitism vs Habitica</a>.</p>
+
+      <div class="vs-pixel-divider"></div>
+
+      <!-- ── CTA ────────────────────────────────────────────── -->
+      <div class="vs-cta">
+        <p class="vs-cta-label">FREE ON iOS | EARLY ACCESS</p>
+        <a
+          href="https://apps.apple.com/us/app/productivitism-life-rpg/id6761625990"
+          class="btn btn--primary btn--lg"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Download Productivitism free on the App Store"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true">
+            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+          </svg>
+          Download Productivitism Free on iOS
+        </a>
+      </div>
+
+      <p class="vs-body" style="text-align:center;margin-top:24px">
+        Related: <a href="/alternatives">Habitica alternatives</a> · <a href="/vs-habitica">Productivitism vs Habitica</a> · <a href="/best-gamified-habit-tracker-apps">Best gamified habit trackers</a> · <a href="/adhd-habit-tracker">ADHD habit tracker</a> · <a href="/pixel-art-focus-timer">Pixel art focus timer</a> · <a href="/life-rpg-app">Life RPG app</a>
+      </p>
+
+    </div>
+  </main>
+
+  <!-- ── FOOTER ─────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer-inner">
+
+      <div class="footer-brand">
+        <div class="footer-logo">PRODUCTIVITISM</div>
+        <div class="footer-tagline">Life-maxxing for multitalented individuals.</div>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="/#features">Features</a>
+        <a href="/alternatives">Habitica Alternatives</a>
+        <a href="/vs-habitica">Productivitism vs Habitica</a>
+        <a href="/best-gamified-habit-tracker-apps">Best Gamified Habit Trackers</a>
+        <a href="/adhd-habit-tracker">ADHD Habit Tracker</a>
+        <a href="/pixel-art-focus-timer">Pixel Art Focus Timer</a>
+        <a href="/life-rpg-app">Life RPG App</a>
+        <a href="/#instagram">Instagram</a>
+        <a href="/#screenshots">Screenshots</a>
+        <a href="/#download">Download</a>
+      </nav>
+
+      <div class="footer-social" aria-label="Social links">
+
+        <!-- Instagram -->
+        <a href="https://instagram.com/productivitism.app" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+          </svg>
+        </a>
+
+        <!-- GitHub -->
+        <a href="https://github.com/keyyard" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true">
+            <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+          </svg>
+        </a>
+
+        <!-- Email -->
+        <a href="mailto:contact@keyyard.xyz" aria-label="Send email">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true">
+            <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+          </svg>
+        </a>
+
+        <!-- Share links -->
+        <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fproductivitism.com%2Fvs-habitica&amp;text=Productivitism%20vs%20Habitica%20comparison" target="_blank" rel="noopener noreferrer" aria-label="Share this page on X">X</a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fproductivitism.com%2Fvs-habitica" target="_blank" rel="noopener noreferrer" aria-label="Share this page on Facebook">Facebook</a>
+        <a href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fproductivitism.com%2Fvs-habitica" target="_blank" rel="noopener noreferrer" aria-label="Share this page on LinkedIn">LinkedIn</a>
+        <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fproductivitism.com%2Fvs-habitica&amp;title=Productivitism%20vs%20Habitica%20comparison" target="_blank" rel="noopener noreferrer" aria-label="Share this page on Reddit">Reddit</a>
+
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-legal">
+          <a href="/privacy.html">Privacy Policy</a>
+          <a href="/terms.html">Terms &amp; Conditions</a>
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple EULA</a>
+        </div>
+        <p class="footer-copy">&copy; 2026 Productivitism. All rights reserved.</p>
+        <p class="footer-copy">Made by <a href="https://keyyard.xyz" target="_blank" rel="noopener noreferrer">keyyard</a></p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Mobile nav toggle (no loader.js) -->
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-menu-btn');
+      var links = document.querySelector('.nav-links');
+      if (!btn || !links) return;
+      btn.addEventListener('click', function () {
+        var open = links.classList.toggle('nav-links--open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    })();
+  </script>
+
+</body>
+</html>

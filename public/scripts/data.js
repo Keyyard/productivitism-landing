@@ -179,6 +179,10 @@ const DATA = {
     links: [
       { label: "Habitica Alternatives", href: "/alternatives" },
       { label: "Productivitism vs Habitica", href: "/vs-habitica" },
+      { label: "Best Gamified Habit Trackers", href: "/best-gamified-habit-tracker-apps" },
+      { label: "ADHD Habit Tracker", href: "/adhd-habit-tracker" },
+      { label: "Pixel Art Focus Timer", href: "/pixel-art-focus-timer" },
+      { label: "Life RPG App", href: "/life-rpg-app" },
       { label: "Web Version", href: "https://app.productivitism.com" },
       { label: "Privacy", href: "privacy.html" },
       { label: "Terms", href: "terms.html" }

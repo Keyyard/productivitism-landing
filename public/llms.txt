@@ -106,6 +106,12 @@ Web SEO: gamified productivity app, habit tracker, focus timer, character creati
 ## Pages & Links
 
 - **Homepage:** https://productivitism.com/ - Full product overview, features, screenshots
+- **Habitica Alternatives:** https://productivitism.com/alternatives
+- **Productivitism vs Habitica:** https://productivitism.com/vs-habitica
+- **Best Gamified Habit Trackers:** https://productivitism.com/best-gamified-habit-tracker-apps
+- **ADHD Habit Tracker:** https://productivitism.com/adhd-habit-tracker
+- **Pixel Art Focus Timer:** https://productivitism.com/pixel-art-focus-timer
+- **Life RPG App:** https://productivitism.com/life-rpg-app
 - **Privacy Policy:** https://productivitism.com/privacy.html - Data handling, deletion, GDPR compliance
 - **Terms & Conditions:** https://productivitism.com/terms.html - Usage terms, liability, IP rights
 
